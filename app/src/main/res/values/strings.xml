@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EventApp</string>
+    <!-- Replace with the OAuth 2.0 client ID from Firebase console -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+</resources>
